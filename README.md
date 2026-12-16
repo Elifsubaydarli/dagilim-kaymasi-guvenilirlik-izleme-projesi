@@ -26,6 +26,29 @@ Farklı kayma mekanizmalarında hangi etiketsiz sinyal performans bozulmasını 
 7. **Raporlama:** Bulguları ve sınırlılıkları yaz; yenilik iddiasını 15-20 çalışmalık literatür matrisiyle doğrula. Negatif sonuçları da raporla.
 
 
+## Depo yapısı
+
+```
+├── README.md
+├── SUNUM_VE_CALISTIRMA_REHBERI.md   sunum ve çalıştırma rehberi
+├── requirements.txt                 paket sürümleri
+├── docs/                            proje önerisi
+├── data/                            ham veriler (yerel; yalnızca README sürümlenir)
+├── src/                             Faz 1 ve Faz 2 kodu, 5 aşama
+│   ├── config.py                    ortak yollar ve görev tanımları
+│   ├── data/                        1) veri yükleme, bölme, ön işleme, Faz 1 keşif
+│   ├── models/                      2) LR, RF, XGBoost, 1B CNN eğitimi
+│   ├── shifts/                      3) kontrollü ve doğal kaymalar
+│   ├── signals/                     4) 11 etiketsiz sinyal ve izleme
+│   └── evaluation/                  5) analiz, testler, şekil ve tablolar
+├── reports/                         Faz 1 raporu (md, docx, pdf) ve şekilleri
+├── results/phase1/                  Faz 1 UCI özet tabloları
+└── faz2/
+    ├── outputs/                     Faz 2 sonuçları, tablolar, şekiller, betikler, demo not defteri
+    ├── makale/                      final makale (md, docx, pdf) ve derleme aracı
+    └── sunum/                       final ve 5 dakikalık sunum (pptx, pdf)
+```
+
 ## Faz 1: veri keşfi
 
 Veri sayıları, eksik değer incelemesi, grafikler, literatür özeti ve yöntem seçimi [`reports/faz1_raporu.md`](reports/faz1_raporu.md) dosyasındadır. Düzenlenebilir rapor `reports/faz1_raporu.docx`, PDF raporu `reports/faz1_raporu.pdf` olarak tutulur. Keşif kodları `src/data/phase1_eda.py` ve `src/data/phase1_readmission_eda.py` dosyalarındadır.
@@ -69,7 +92,7 @@ Windows:
 Linux/macOS:
 
 ```bash
-pip install -r faz2/outputs/requirements.txt
+pip install -r requirements.txt
 bash faz2/outputs/run_all.sh          # ham veriler depo kökündeki data/ altında (ya da DKGI_WORK ile başka klasör)
 cd faz2/makale && python tools/derle.py
 ```

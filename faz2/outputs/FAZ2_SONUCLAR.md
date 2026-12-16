@@ -166,10 +166,13 @@ src/                                   (depo kökü; Faz 1 yapısına göre 5 a�
   evaluation/extra_figures.py          5) CNN öğrenme eğrileri, güvenilirlik diyagramları
   evaluation/ek_ciktilar.py            5) karmaşıklık matrisi, örnek tahminler, iş akışı/mimari şekilleri
   evaluation/literatur_deneyleri.py    5) SMOTE, kalibrasyon, SHAP (literatür)
+  evaluation/ek_dogrulama.py           5) 5 katlı çapraz doğrulama, UCI ölüm/bakımevi duyarlılığı
+requirements.txt                       paket sürümleri (depo kökü)
 faz2/outputs/
   FAZ2_SONUCLAR.md        bu belge
   run_all.bat / run_all.sh  tüm deneyleri sırayla çalıştırır
-  requirements.txt        sürümler
+  kurulum.bat / demo_ac.bat  Windows kurulumu ve canlı demo
+  notebooks/              adım adım demo not defteri (proje_demo.ipynb)
   results/                CSV/JSON sonuçlar, pencereler/*.parquet (16.200 pencere)
   tables/                 Markdown tablolar (makaleye aktarılabilir)
   figures/                PNG şekiller (200 dpi)

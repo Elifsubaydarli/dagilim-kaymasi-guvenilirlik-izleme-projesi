@@ -6,7 +6,7 @@ if not exist .venv (
 )
 call .venv\Scripts\activate.bat
 python -m pip install --upgrade pip
-python -m pip install -r faz2\outputs\requirements.txt
+python -m pip install -r requirements.txt
 echo.
 echo Kurulum tamamlandi. Demo icin: faz2\outputs\demo_ac.bat
 pause

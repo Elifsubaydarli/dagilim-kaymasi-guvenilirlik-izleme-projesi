@@ -79,30 +79,32 @@ Daha kapsamlı soru-cevap listesi ve süreli konuşma metni ayrı çalışma tas
 * **Özgünlük nedir?** Üç sinyal ailesinin aynı protokolde, kayma varlığına göre değil performans bozulmasına göre karşılaştırılması ve iki negatif sonuç (makale Bölüm 2.5, 22 çalışmalık literatür matrisi).
 * **TableShift?** İkinci TableShift görevi, veri sunucularına erişim olmadığı için yapılamadı; makalede sınırlılık olarak yazıldı.
 
-## 7. GitHub commit planı (her biriniz kendi hesabından)
+## 7. GitHub commit'leri
 
-Tebligat düzenli ve anlamlı commit istiyor. Dosyaları aşağıdaki gibi küçük commit'lere bölüp ikiniz arasında paylaştırın:
+Proje GitHub'a aşağıdaki anlamlı commit'lerle yüklendi. Commit'ler Elif Su Baydarlı hesabından atıldı ve her birinde Zehra Akgül `Co-authored-by` satırıyla ortak yazar olarak yer alır.
 
-| Commit mesajı | Dosyalar | Öneri |
-|---|---|---|
-| `Faz 2: görev bölmeleri ve ortak yapılandırma eklendi` | `faz2/outputs/src/config.py`, `data_tasks.py` | Zehra |
-| `Model eğitimi: LR, RF, XGBoost ve 1B CNN eklendi` | `faz2/outputs/src/models.py` | Elif Su |
-| `Kontrollü kayma üreteçleri eklendi` | `faz2/outputs/src/shifts.py` | Elif Su |
-| `İzleme: 11 etiketsiz sinyal ve eşik kalibrasyonu eklendi` | `faz2/outputs/src/monitor.py` | Zehra |
-| `Analiz: birleşimler, LOSO/LODO ve Wilcoxon testleri eklendi` | `faz2/outputs/src/analysis.py`, `extra_figures.py` | Elif Su |
-| `Literatür deneyleri: SMOTE, kalibrasyon ve SHAP karşılaştırması eklendi` | `faz2/outputs/src/literatur_deneyleri.py` ve `literatur_*` sonuçları | Zehra |
-| `Deney sonuçları, tablolar ve şekiller eklendi` | `faz2/outputs/results/`, `tables/`, `figures/`, `FAZ2_SONUCLAR.md` | Zehra |
-| `Windows kurulum ve çalıştırma betikleri eklendi` | `faz2/outputs/*.bat`, `run_all.sh`, `requirements.txt` | Zehra |
-| `Adım adım demo not defteri eklendi` | `faz2/outputs/notebooks/` | Elif Su |
-| `Final makale eklendi` | `faz2/makale/` | Elif Su |
-| `Final sunum eklendi` | `faz2/sunum/` | Zehra |
-| `README'ye Faz 2 ve çalıştırma adımları eklendi` | `README.md`, `.gitignore`, `SUNUM_VE_CALISTIRMA_REHBERI.md` | Elif Su |
+| Commit mesajı | Dosyalar |
+|---|---|
+| `Faz 1: UCI Diabetes ön işleme ve rapor metni güncellendi` | `reports/faz1_raporu.md`, `src/data/preprocessing.py` |
+| `Faz 2: görev bölmeleri ve ortak yapılandırma eklendi` | `src/config.py`, `src/data/data_tasks.py` |
+| `Model eğitimi: LR, RF, XGBoost ve 1B CNN eklendi` | `src/models/` |
+| `Kontrollü kayma üreteçleri eklendi` | `src/shifts/` |
+| `İzleme: 11 etiketsiz sinyal ve eşik kalibrasyonu eklendi` | `src/signals/` |
+| `Analiz: birleşimler, LOSO/LODO ve Wilcoxon testleri eklendi` | `src/evaluation/analysis.py`, `extra_figures.py`, `ek_ciktilar.py`, `ek_dogrulama.py` |
+| `Literatür deneyleri: SMOTE, kalibrasyon ve SHAP karşılaştırması eklendi` | `src/evaluation/literatur_deneyleri.py` ve `literatur_*` sonuçları |
+| `Deney sonuçları, tablolar ve şekiller eklendi` | `faz2/outputs/results/`, `tables/`, `figures/`, `FAZ2_SONUCLAR.md` |
+| `Windows kurulum ve çalıştırma betikleri eklendi` | `faz2/outputs/*.bat`, `run_all.sh` |
+| `Adım adım demo not defteri eklendi` | `faz2/outputs/notebooks/` |
+| `Final makale eklendi` | `faz2/makale/` |
+| `README'ye Faz 2 ve çalıştırma adımları eklendi` | `README.md`, `.gitignore` |
+| `Final sunum ve çalıştırma rehberi eklendi` | `faz2/sunum/`, `SUNUM_VE_CALISTIRMA_REHBERI.md` |
+| `Depo yapısı düzenlendi` | `requirements.txt` tek dosyada, boş klasörler kaldırıldı |
 
-Örnek komutlar (depo klasöründe, Git Bash veya PowerShell):
+Yeni bir değişiklik için (depo klasöründe, Git Bash veya PowerShell):
 
 ```bash
-git add faz2/outputs/src/config.py faz2/outputs/src/data_tasks.py
-git commit -m "Faz 2: görev bölmeleri ve ortak yapılandırma eklendi"
+git add <dosyalar>
+git commit -m "Kısa ve anlamlı açıklama"
 git push
 ```
 
