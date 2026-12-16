@@ -26,3 +26,17 @@ reports/figures/*.csv
 
 # Sunum LMS üzerinden teslim edilir
 reports/*.pptx
+
+# Faz 2 ara çıktıları (bölme parquet, eğitilmiş modeller, izleme pencereleri)
+cache/
+.ipynb_checkpoints/
+
+# Yerel yedek kopyalar (düzenleme öncesi)
+yedek_2026-12-15/
+
+# Düzenleme öncesi yedekler ve yerel kontrol klasörleri (depoya girmez)
+*.yedek_*
+*_yedek_*/
+yedek_*/
+.rapor-kontrol/
+.sunum-kontrol/
