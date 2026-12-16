@@ -1,12 +1,9 @@
 # Faz 1 Proje İlerleme Durum Raporu
 
-**Proje:** Tablosal Veride Dağılım Kaymasına Duyarlı Güvenilirlik İzleme: Güven, Kalibrasyon, Veri Kayması ve Açıklama Sinyallerinin Erken Uyarı Performansının Karşılaştırmalı Analizi
-
-**Grup üyeleri:** Elif Su Baydarlı (241230017), Zehra Akgül (241230036)
-
-**Ders sorumlusu:** Dr. Öğr. Üyesi Hayri İncekara
-
-**Rapor tarihi:** 9 Kasım 2026
+**Proje:** Tablosal Veride Dağılım Kaymasına Duyarlı Güvenilirlik İzleme: Güven, Kalibrasyon, Veri Kayması ve Açıklama Sinyallerinin Erken Uyarı Performansının Karşılaştırmalı Analizi  
+**Grup üyeleri:** Elif Su Baydarlı (241230017), Zehra Akgül (241230036)  
+**Ders sorumlusu:** Dr. Öğr. Üyesi Hayri İncekara  
+**Rapor tarihi:** 9 Kasım 2026  
 **Proje alanı:** Makine öğrenmesi
 
 ## 1. Projenin tanımı ve amacı
@@ -33,10 +30,8 @@ Faz 1’de iki gerçek veri kaynağından üç etiketli ikili sınıflandırma g
 - **ACSEmployment:** Çalışıyor olma hedefi `ESR == 1` olarak tanımlanır. Folktables 0.0.12’de bu görev için ek satır filtresi uygulanmamıştır. 16 girdi özelliği vardır: 1 sayısal ve 15 kategorik.
 - **Diabetes 130-US Hospitals:** Hedef, `readmitted` değeri `<30` olan kayıtların yeniden yatış pozitif sınıfı olarak belirlenmesidir. `>30` ve `NO` negatif sınıftır. UCI’deki 101.766 ham kaydın 2.273’ünde `race` eksik olduğu için bu kayıtlar çıkarılmış; 99.493 kayıt kalmıştır. Ham CSV’de 50 sütun bulunur. Kimlikler, hedef, alan değişkeni `admission_source_id` ve yüksek eksikliği nedeniyle `weight` model girdilerinden çıkarıldığında 45 girdi özelliği kalır. Bu görev TableShift’in Hospital Readmission tanımıyla uyumludur [1, 11, 12].
 
-Folktables: https://github.com/socialfoundations/folktables
-
-ACS PUMS: https://www.census.gov/programs-surveys/acs/microdata.html
-
+Folktables: https://github.com/socialfoundations/folktables  
+ACS PUMS: https://www.census.gov/programs-surveys/acs/microdata.html  
 UCI Diabetes 130-US Hospitals: https://archive.ics.uci.edu/dataset/296/diabetes+130-us-hospitals-for-years-1999-2008
 
 ### 2.2. Veri setlerinin genel özellikleri
@@ -185,7 +180,7 @@ Etiketler kullanılarak Accuracy, Precision, Recall, F1, ROC-AUC ve PR-AUC hesap
 | Literatür taraması | İlk tarama tamamlandı | Beş UCI yeniden yatış çalışması ile Folktables, TableShift ve izleme kaynakları incelendi. |
 | Yöntem / mimari seçimi | Tamamlandı | Lojistik Regresyon, Random Forest, XGBoost ve düşük uygunluk kontrolü olarak 1B CNN seçildi; modeller eğitilmedi. |
 
-Proje deposu: https://github.com/Elifsubaydarli/dagilim-kaymasi-guvenilirlik-izleme-projesi
+Proje deposu: https://github.com/Elifsubaydarli/dagilim-kaymasi-guvenilirlik-izleme-projesi. GitHub’daki `main` dalı bu yerel rapor ve son ön işleme çıktılarıyla henüz eşitlenmemiştir.
 
 ## 7. Sonuç ve sonraki fazın planı
 
