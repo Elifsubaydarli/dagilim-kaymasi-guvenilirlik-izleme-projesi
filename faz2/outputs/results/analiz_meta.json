@@ -1,0 +1,14 @@
+{
+  "best_combo": "fixed_mean_z",
+  "n_windows": 16200,
+  "n_setups": 54,
+  "type_recognition_LODO_level>=3": {
+    "concept": 0.0,
+    "covariate": 0.712,
+    "domain": 0.0,
+    "geographic": 0.787,
+    "missing": 0.984,
+    "noise": 0.01,
+    "temporal": 0.18
+  }
+}

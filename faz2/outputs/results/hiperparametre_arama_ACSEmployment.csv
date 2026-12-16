@@ -1,0 +1,43 @@
+task,model,shortcut,params,tune_auc
+DiabetesReadmission,LR,False,"{""C"": 0.01}",0.6798076090251612
+DiabetesReadmission,LR,False,"{""C"": 0.1}",0.683158481659521
+DiabetesReadmission,LR,False,"{""C"": 1.0}",0.6643822268416266
+DiabetesReadmission,LR,False,"{""C"": 10.0}",0.6404876358754493
+DiabetesReadmission,RF,False,"{""max_depth"": 12, ""min_samples_leaf"": 5}",0.6874269195790567
+DiabetesReadmission,RF,False,"{""max_depth"": 12, ""min_samples_leaf"": 20}",0.6872834654194276
+DiabetesReadmission,RF,False,"{""max_depth"": 24, ""min_samples_leaf"": 5}",0.6835536572690659
+DiabetesReadmission,RF,False,"{""max_depth"": 24, ""min_samples_leaf"": 20}",0.687570373738686
+DiabetesReadmission,XGB,False,"{""max_depth"": 4, ""learning_rate"": 0.05}",0.686790849248625
+DiabetesReadmission,XGB,False,"{""max_depth"": 4, ""learning_rate"": 0.1}",0.6818985210688147
+DiabetesReadmission,XGB,False,"{""max_depth"": 6, ""learning_rate"": 0.05}",0.6923233077822528
+DiabetesReadmission,XGB,False,"{""max_depth"": 6, ""learning_rate"": 0.1}",0.6904949439175436
+DiabetesReadmission,XGB,False,"{""max_depth"": 8, ""learning_rate"": 0.05}",0.686713708804296
+DiabetesReadmission,XGB,False,"{""max_depth"": 8, ""learning_rate"": 0.1}",0.6889643151011217
+DiabetesReadmission,CNN,False,"{""lr"": 0.001, ""channels"": 16}",0.6573637997488199
+DiabetesReadmission,CNN,False,"{""lr"": 0.0003, ""channels"": 16}",0.6512331644363605
+ACSIncome,LR,False,"{""C"": 0.01}",0.8916789901652002
+ACSIncome,LR,False,"{""C"": 0.1}",0.9004051834991158
+ACSIncome,LR,False,"{""C"": 1.0}",0.9014087576187638
+ACSIncome,LR,False,"{""C"": 10.0}",0.901037556352077
+ACSIncome,RF,False,"{""max_depth"": 12, ""min_samples_leaf"": 5}",0.8808502624180276
+ACSIncome,RF,False,"{""max_depth"": 12, ""min_samples_leaf"": 20}",0.8804323704472423
+ACSIncome,RF,False,"{""max_depth"": 24, ""min_samples_leaf"": 5}",0.8919705383109864
+ACSIncome,RF,False,"{""max_depth"": 24, ""min_samples_leaf"": 20}",0.8868519064421724
+ACSIncome,XGB,False,"{""max_depth"": 4, ""learning_rate"": 0.1, ""n_estimators"": 1000}",0.9106886004311814
+ACSIncome,XGB,False,"{""max_depth"": 6, ""learning_rate"": 0.1, ""n_estimators"": 1000}",0.9115151595447799
+ACSIncome,XGB,False,"{""max_depth"": 8, ""learning_rate"": 0.1, ""n_estimators"": 1000}",0.9113864187172369
+ACSIncome,CNN,False,"{""lr"": 0.001, ""channels"": 16}",0.899140394211329
+ACSIncome,CNN,False,"{""lr"": 0.0003, ""channels"": 16}",0.896734239475837
+ACSEmployment,LR,False,"{""C"": 0.01}",0.8662827841569051
+ACSEmployment,LR,False,"{""C"": 0.1}",0.867742346424409
+ACSEmployment,LR,False,"{""C"": 1.0}",0.8678663466121579
+ACSEmployment,LR,False,"{""C"": 10.0}",0.86795477367999
+ACSEmployment,RF,False,"{""max_depth"": 12, ""min_samples_leaf"": 5}",0.8886249610784718
+ACSEmployment,RF,False,"{""max_depth"": 12, ""min_samples_leaf"": 20}",0.8881396071421253
+ACSEmployment,RF,False,"{""max_depth"": 24, ""min_samples_leaf"": 5}",0.8946422194294947
+ACSEmployment,RF,False,"{""max_depth"": 24, ""min_samples_leaf"": 20}",0.892718904260643
+ACSEmployment,XGB,False,"{""max_depth"": 4, ""learning_rate"": 0.1, ""n_estimators"": 1000}",0.8986113922569461
+ACSEmployment,XGB,False,"{""max_depth"": 6, ""learning_rate"": 0.1, ""n_estimators"": 1000}",0.8980385103318065
+ACSEmployment,XGB,False,"{""max_depth"": 8, ""learning_rate"": 0.1, ""n_estimators"": 1000}",0.8981495598148691
+ACSEmployment,CNN,False,"{""lr"": 0.001, ""channels"": 16}",0.8968025642263062
+ACSEmployment,CNN,False,"{""lr"": 0.0003, ""channels"": 16}",0.894097780795275

@@ -1,0 +1,37 @@
+task,model,shortcut,params,tune_auc
+ACSIncome,LR,True,"{""C"": 0.01}",0.9683253110742739
+ACSIncome,LR,True,"{""C"": 0.1}",0.9715903481394872
+ACSIncome,LR,True,"{""C"": 1.0}",0.9723942301562911
+ACSIncome,LR,True,"{""C"": 10.0}",0.9722550296812835
+ACSIncome,RF,True,"{""max_depth"": 12, ""min_samples_leaf"": 5}",0.9684972415294724
+ACSIncome,RF,True,"{""max_depth"": 12, ""min_samples_leaf"": 20}",0.968133463707028
+ACSIncome,RF,True,"{""max_depth"": 24, ""min_samples_leaf"": 5}",0.9709796645277269
+ACSIncome,RF,True,"{""max_depth"": 24, ""min_samples_leaf"": 20}",0.9693102757378074
+ACSIncome,XGB,True,"{""max_depth"": 4, ""learning_rate"": 0.1, ""n_estimators"": 1000}",0.9746443037079509
+ACSIncome,XGB,True,"{""max_depth"": 6, ""learning_rate"": 0.1, ""n_estimators"": 1000}",0.9745166233724427
+ACSIncome,XGB,True,"{""max_depth"": 8, ""learning_rate"": 0.1, ""n_estimators"": 1000}",0.9742968690846698
+ACSEmployment,LR,True,"{""C"": 0.01}",0.9679720181481748
+ACSEmployment,LR,True,"{""C"": 0.1}",0.9688934816108588
+ACSEmployment,LR,True,"{""C"": 1.0}",0.9690730858706423
+ACSEmployment,LR,True,"{""C"": 10.0}",0.969075756664258
+ACSEmployment,RF,True,"{""max_depth"": 12, ""min_samples_leaf"": 5}",0.9731013731449059
+ACSEmployment,RF,True,"{""max_depth"": 12, ""min_samples_leaf"": 20}",0.9728103359712928
+ACSEmployment,RF,True,"{""max_depth"": 24, ""min_samples_leaf"": 5}",0.9740654965858133
+ACSEmployment,RF,True,"{""max_depth"": 24, ""min_samples_leaf"": 20}",0.973346616785409
+ACSEmployment,XGB,True,"{""max_depth"": 4, ""learning_rate"": 0.1, ""n_estimators"": 1000}",0.9754330949672068
+ACSEmployment,XGB,True,"{""max_depth"": 6, ""learning_rate"": 0.1, ""n_estimators"": 1000}",0.9752176366253068
+ACSEmployment,XGB,True,"{""max_depth"": 8, ""learning_rate"": 0.1, ""n_estimators"": 1000}",0.9750609291320781
+DiabetesReadmission,LR,True,"{""C"": 0.01}",0.9150670174526873
+DiabetesReadmission,LR,True,"{""C"": 0.1}",0.913973517820796
+DiabetesReadmission,LR,True,"{""C"": 1.0}",0.908143324238881
+DiabetesReadmission,LR,True,"{""C"": 10.0}",0.9016039799055909
+DiabetesReadmission,RF,True,"{""max_depth"": 12, ""min_samples_leaf"": 5}",0.9091529167208002
+DiabetesReadmission,RF,True,"{""max_depth"": 12, ""min_samples_leaf"": 20}",0.9115104369667837
+DiabetesReadmission,RF,True,"{""max_depth"": 24, ""min_samples_leaf"": 5}",0.9123928153826166
+DiabetesReadmission,RF,True,"{""max_depth"": 24, ""min_samples_leaf"": 20}",0.9110584210298386
+DiabetesReadmission,XGB,True,"{""max_depth"": 4, ""learning_rate"": 0.05}",0.9096698930319173
+DiabetesReadmission,XGB,True,"{""max_depth"": 4, ""learning_rate"": 0.1}",0.9134660148975793
+DiabetesReadmission,XGB,True,"{""max_depth"": 6, ""learning_rate"": 0.05}",0.9103127300679918
+DiabetesReadmission,XGB,True,"{""max_depth"": 6, ""learning_rate"": 0.1}",0.9132061734008922
+DiabetesReadmission,XGB,True,"{""max_depth"": 8, ""learning_rate"": 0.05}",0.9081162574163094
+DiabetesReadmission,XGB,True,"{""max_depth"": 8, ""learning_rate"": 0.1}",0.9101164956043482

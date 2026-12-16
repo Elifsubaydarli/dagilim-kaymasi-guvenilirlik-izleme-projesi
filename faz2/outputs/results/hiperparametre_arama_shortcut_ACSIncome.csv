@@ -1,0 +1,12 @@
+task,model,shortcut,params,tune_auc
+ACSIncome,LR,True,"{""C"": 0.01}",0.9683253110742739
+ACSIncome,LR,True,"{""C"": 0.1}",0.9715903481394872
+ACSIncome,LR,True,"{""C"": 1.0}",0.9723942301562911
+ACSIncome,LR,True,"{""C"": 10.0}",0.9722550296812835
+ACSIncome,RF,True,"{""max_depth"": 12, ""min_samples_leaf"": 5}",0.9684972415294724
+ACSIncome,RF,True,"{""max_depth"": 12, ""min_samples_leaf"": 20}",0.968133463707028
+ACSIncome,RF,True,"{""max_depth"": 24, ""min_samples_leaf"": 5}",0.9709796645277269
+ACSIncome,RF,True,"{""max_depth"": 24, ""min_samples_leaf"": 20}",0.9693102757378074
+ACSIncome,XGB,True,"{""max_depth"": 4, ""learning_rate"": 0.1, ""n_estimators"": 1000}",0.9746443037079509
+ACSIncome,XGB,True,"{""max_depth"": 6, ""learning_rate"": 0.1, ""n_estimators"": 1000}",0.9745166233724427
+ACSIncome,XGB,True,"{""max_depth"": 8, ""learning_rate"": 0.1, ""n_estimators"": 1000}",0.9742968690846698

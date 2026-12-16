@@ -1,0 +1,16 @@
+method,det_auroc
+Güven düşüşü,0.7772954322077299
+Entropi,0.775915079398523
+BBSD (çıktı KS),0.8196250360822217
+ATC,0.768711333039016
+PSI,0.723656666152682
+KS (sayısal),0.7447092686888385
+Wasserstein,0.741293925266759
+Alan sınıflandırıcı,0.693173386005678
+SHAP kayması,0.7068548923144162
+Açıklama kayması (ESD),0.6896806032445242
+Açıklama–bağımlılık uyuşm.,0.5445078034395276
+Sabit ağırlıklı (ort. z),0.8377382582425444
+Öğrenilmiş genel birleşim,0.639499854163604
+Kayma türüne duyarlı (LR uzmanlar),0.5340390602991193
+Kayma türüne duyarlı (en iyi-3 sinyal),0.8411030011110495
